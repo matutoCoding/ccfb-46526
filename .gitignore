@@ -16,3 +16,9 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+dist/
+dist-verify/
+smoke-shots/
+smoke-downloads/
+*.local
+.DS_Store
